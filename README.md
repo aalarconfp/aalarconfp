@@ -83,7 +83,7 @@ Each repository below follows the same standard: problem, solution, tools, and b
 Financial Reporting · US GAAP · Budgeting & Forecasting · Cash Flow Forecasting · Financial Modeling · Variance Analysis · Internal Controls · Audit Support
 
 **Business Intelligence & Analytics**
-Excel (Advanced) · Power Query · Power Pivot · Power BI · VBA
+Excel (Advanced) · Power Query · Power Pivot · Power BI · VBA · SQL · Python
 
 **Systems**
 QuickBooks Online & Desktop · Zoho Books · ERP-Integrated Reporting Workflows
