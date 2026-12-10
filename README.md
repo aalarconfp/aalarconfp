@@ -8,7 +8,7 @@ Medellín, Colombia · [LinkedIn](https://linkedin.com/in/aalarconfp) · aalarco
 
 ## Profile
 
-Finance and controllership professional with 5+ years owning end-to-end financial reporting and accounting operations for US-based investment firms and SMB portfolios. Background spans private debt, real estate development, construction, investment management, and multi-industry SMB accounting.
+Finance and controllership professional with 6+ years owning end-to-end financial reporting and accounting operations for US-based investment firms and SMB portfolios. Background spans private debt, real estate development, construction, investment management, and multi-industry SMB accounting.
 
 Core focus: building the reporting infrastructure, financial models, and controls that let finance and business leaders make decisions on current, reliable numbers — multi-entity consolidation under US GAAP, budgeting and forecasting cycles, cash flow modeling, and ERP-integrated reporting automation.
 
