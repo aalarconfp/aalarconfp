@@ -35,8 +35,8 @@ Each project below follows the same standard: problem, solution, tools, and busi
 
 ### AI-Assisted Financial Package Workflow with Human Review Gates
 **Problem:** Monthly CFO packages for multiple companies are produced under a fixed close calendar from financial consolidation files, support schedules, and presentation decks. The same figure can differ between workbook and slides, commentary can carry stale prior-month text, and a figure can reach the CFO without a documented source.
-**Solution:** Built a set of AI-assisted skills (Claude plugin) that run the review in a fixed sequence: (1) deterministic tie-out checks on the financial consolidation files and kpis, including the balance sheet equation, net income to equity, cash flow to balance sheet cash, and a comparison of prior-period balances against the prior close to detect restatements; (2) a review workbook with materiality-based variance commentary and a data-review log that classifies each exception by owner (source data, package consistency, financial analysis); (3) deck commentary updated from the final workbook, with a trace file that maps every figure to its source cell; (4) a final validation script that ties the released deck to the workbook and reports exceptions only. The analyst reviews and edits the workbook before the deck is updated, and the edited version becomes the source. No figure is written that is not in a source file.
-**Tools:** Excel, Python, PowerPoint, Claude (skills and plugins)
+**Solution:** Built a set of AI-assisted skills that run the review in a fixed sequence: deterministic financial data review checks on the financial consolidation files and kpis, including the balance sheet equation, net income to equity, cash flow to balance sheet cash, and a comparison of prior-period balances against the prior close to detect restatements; a review workbook with materiality-based variance commentary and a data-review log that classifies each exception by owner (source data, package consistency, financial analysis); deck commentary updated from the final workbook, with a trace file that maps every figure to its source cell; a final validation script that ties the released deck to the workbook and reports exceptions only. The analyst reviews and edits the workbook before the deck is updated, and the edited version becomes the source. No figure is written that is not in a source file.
+**Tools:** Excel, Python, PowerPoint, AI skills and plugins
 **Business Impact:** Standardizes the review sequence (verify, analyze, comment, validate) and leaves a traceable record behind each figure in the CFO commentary.
 
 ### Executive FP&A Dashboard
@@ -115,7 +115,7 @@ QuickBooks Online & Desktop · Zoho Books · ERP-Integrated Reporting Workflows
 
 ### Current Role
 
-**Fractional Financial Analyst** — preparing the monthly financial analysis behind CFO-delivered packages for a portfolio of US-based SMB clients in energy, construction, and wholesale and e-commerce. Starting from bookkeeper-prepared financials and consolidated master files, the work covers:
+**Fractional Financial Analyst** — preparing the monthly financial analysis behind CFO-delivered packages for a portfolio of US-based SMB clients in energy, construction, and wholesale and e-commerce. Starting from accountant-prepared financials and consolidated financial statement files, the work covers:
 
 - **Financial Integrity checks:** tie-outs of the balance sheet equation, net income to equity, and cash flow to balance sheet cash; comparison against the prior close to detect restated historical figures.
 - **Variance analysis in actuals and budget:** month vs. prior month and prior year, YTD vs. budget, with client-specific materiality thresholds; gross profit bridges that separate volume from margin; drivers classified as price, volume, mix, timing, or one-off.
