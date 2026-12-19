@@ -19,19 +19,25 @@ Core focus: building the reporting infrastructure, financial models, and control
 | Area | Scope |
 |---|---|
 | **Financial Reporting & Controllership** | Month-end close, accruals, intercompany reconciliations, multi-entity consolidation under US GAAP |
-| **FP&A** | Budgeting cycles, variance analysis, margin driver identification, management reporting |
+| **FP&A** | Budgeting cycles, budget vs. actual and full-year outlook, variance analysis and bridges (volume vs. margin), margin driver identification, run-rate normalization, management reporting |
 | **Cash Flow & Treasury** | Rolling cash flow forecasting, liquidity tracking, capital allocation support |
 | **Financial Modeling** | Valuation models, restructuring models, comparable company analysis |
 | **Business Intelligence** | Power BI and Excel-based reporting systems, ERP-integrated automation |
 | **Audit & Compliance** | Year-end audit support, balance sheet and P&L reconciliations, regulatory compliance documentation |
 
-Industries: Private Debt · Real Estate & Construction · Investment Management · Professional Services · SMB & Startup Environments
+Industries: Private Debt · Real Estate & Construction · Investment Management · Energy · Nonprofit · Wholesale & E-commerce · Professional Services · SMB & Startup Environments
 
 ---
 
 ## Featured Projects
 
-Each repository below follows the same standard: problem, solution, tools, and business impact.
+Each project below follows the same standard: problem, solution, tools, and business impact.
+
+### AI-Assisted Financial Package Workflow with Human Review Gates
+**Problem:** Monthly CFO packages for multiple companies are produced under a fixed close calendar from financial consolidation files, support schedules, and presentation decks. The same figure can differ between workbook and slides, commentary can carry stale prior-month text, and a figure can reach the CFO without a documented source.
+**Solution:** Built a set of AI-assisted skills (Claude plugin) that run the review in a fixed sequence: (1) deterministic tie-out checks on the financial consolidation files and kpis, including the balance sheet equation, net income to equity, cash flow to balance sheet cash, and a comparison of prior-period balances against the prior close to detect restatements; (2) a review workbook with materiality-based variance commentary and a data-review log that classifies each exception by owner (source data, package consistency, financial analysis); (3) deck commentary updated from the final workbook, with a trace file that maps every figure to its source cell; (4) a final validation script that ties the released deck to the workbook and reports exceptions only. The analyst reviews and edits the workbook before the deck is updated, and the edited version becomes the source. No figure is written that is not in a source file.
+**Tools:** Excel, Python, PowerPoint, Claude (skills and plugins)
+**Business Impact:** Standardizes the review sequence (verify, analyze, comment, validate) and leaves a traceable record behind each figure in the CFO commentary.
 
 ### Executive FP&A Dashboard
 **Problem:** Budget preparation and variance analysis relied on multiple spreadsheets, making it difficult to consistently evaluate business performance, understand key drivers, and support planning discussions across departments
@@ -80,10 +86,10 @@ Each repository below follows the same standard: problem, solution, tools, and b
 ## Core Technologies
 
 **Finance**
-Financial Reporting · US GAAP · Budgeting & Forecasting · Cash Flow Forecasting · Financial Modeling · Variance Analysis · Internal Controls · Audit Support
+Financial Reporting · US GAAP · Budgeting & Forecasting · Financial Modeling · Variance Analysis · Financial Planning & Analysis · Internal Controls · Audit Support
 
 **Business Intelligence & Analytics**
-Excel (Advanced) · Power Query · Power Pivot · Power BI · VBA · SQL · Python
+Excel (Advanced) · Power Query · Power Pivot · Power BI · VBA · SQL · Python · AI-Assisted Financial Reporting Workflows
 
 **Systems**
 QuickBooks Online & Desktop · Zoho Books · ERP-Integrated Reporting Workflows
@@ -107,11 +113,23 @@ QuickBooks Online & Desktop · Zoho Books · ERP-Integrated Reporting Workflows
 
 ## Current Focus
 
+### Current Role
+
+**Fractional Financial Analyst** — preparing the monthly financial analysis behind CFO-delivered packages for a portfolio of US-based SMB clients in energy, construction, and wholesale and e-commerce. Starting from bookkeeper-prepared financials and consolidated master files, the work covers:
+
+- **Financial Integrity checks:** tie-outs of the balance sheet equation, net income to equity, and cash flow to balance sheet cash; comparison against the prior close to detect restated historical figures.
+- **Variance analysis in actuals and budget:** month vs. prior month and prior year, YTD vs. budget, with client-specific materiality thresholds; gross profit bridges that separate volume from margin; drivers classified as price, volume, mix, timing, or one-off.
+- **Working capital and liquidity:** DSO, DPO, cash conversion cycle, current ratio, credit line usage, and the bridge from EBITDA to cash.
+- **KPI analysis:** monthly tracking of profitability (gross margin, EBITDA margin, operating expenses and net indirect costs as a percentage of revenue), working capital days on a consistent basis, balance sheet ratios (current ratio, liabilities to equity, cash coverage of payables, net over- or under-billing, funded debt), productivity (headcount, trailing-twelve-month revenue per employee, personnel cost as a percentage of revenue), and backlog and project concentration (top-project share, backlog in months of revenue, jobs with projected losses). Ratios the master file writes by macro are recalculated from source and the method is documented.
+- **Earnings quality:** run-rate normalization, accrual reversals, billings in excess of or behind work done, and backlog for percentage-of-completion businesses.
+- **Management commentary:** what happened, why, and what it implies, with two or three drivers per package, reviewed with the controller before reaching the CFO.
+
+### Focus Areas
+
 Building on a foundation in controllership, financial reporting, and FP&A by expanding capabilities in modern finance systems, analytics, and automation.
 
-Current areas of focus include:
-
 - Finance automation using AI-assisted workflows
+- Financial package review controls and data integrity before analysis
 - Business Intelligence and executive reporting
 - Financial/accounting systems integration and reporting architecture
 - Financial process automation and decision support
@@ -129,4 +147,4 @@ Current areas of focus include:
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/aalarconfp) · [Portfolio](#) · aalarconfp@gmail.com
+[LinkedIn](https://linkedin.com/in/aalarconfp) · [Portfolio](https://aalarconfp.github.io) · aalarconfp@gmail.com
