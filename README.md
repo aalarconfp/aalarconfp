@@ -25,7 +25,7 @@ Core focus: building the reporting infrastructure, financial models, and control
 | **Business Intelligence** | Power BI and Excel-based reporting systems, ERP-integrated automation |
 | **Audit & Compliance** | Year-end audit support, balance sheet and P&L reconciliations, regulatory compliance documentation |
 
-Industries: Private Debt · Real Estate & Construction · Investment Management · Energy · Nonprofit · Wholesale & E-commerce · Professional Services · SMB & Startup Environments
+Industries: Private Debt · Real Estate & Construction · Investment Management · Energy · E-commerce · Professional Services · SMB & Startup Environments
 
 ---
 
