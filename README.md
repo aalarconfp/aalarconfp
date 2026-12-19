@@ -122,7 +122,8 @@ QuickBooks Online & Desktop · Zoho Books · ERP-Integrated Reporting Workflows
 - **Working capital and liquidity:** DSO, DPO, cash conversion cycle, current ratio, credit line usage, and the bridge from EBITDA to cash.
 - **KPI analysis:** monthly tracking of profitability (gross margin, EBITDA margin, operating expenses and net indirect costs as a percentage of revenue), working capital days on a consistent basis, balance sheet ratios (current ratio, liabilities to equity, cash coverage of payables, net over- or under-billing, funded debt), productivity (headcount, trailing-twelve-month revenue per employee, personnel cost as a percentage of revenue), and backlog and project concentration (top-project share, backlog in months of revenue, jobs with projected losses). Ratios the master file writes by macro are recalculated from source and the method is documented.
 - **Earnings quality:** run-rate normalization, accrual reversals, billings in excess of or behind work done, and backlog for percentage-of-completion businesses.
-- **Management commentary:** what happened, why, and what it implies, with two or three drivers per package, reviewed with the controller before reaching the CFO.
+**- Cross-functional collaboration & business intelligence:** bridge Finance, Controlling, and BI to streamline reporting processes, strengthen data reliability, enhance financial analysis capabilities, and improve team productivity through automation and standardized analytical frameworks.
+- **Management commentary:** explain what happened, why it happened, and its business implications, highlighting key financial and operational performance with two or three main drivers per package, reviewed with the controller and CFO.
 
 ### Focus Areas
 
